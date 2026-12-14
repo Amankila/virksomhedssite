@@ -76,3 +76,245 @@ h2 {
 }
 
 /* EGEN CSS */
+/*Mobile first*/
+/* Billeder - alle */
+img {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  height: auto;
+}
+
+.herobillede {
+  width: 100%;
+  display: block;
+}
+#billede2 {
+  height: 230px;
+  object-fit: cover;
+}
+#billede3,
+#billede4 {
+  height: 40px;
+}
+#billede6 {
+  width: 45%;
+  height: auto;
+}
+#video1 {
+  height: 230px;
+  width: 100%;
+}
+
+/* Logo for Frederiksberg fonden og Frederiksberg kommune */
+.sponsorlogo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+.sponsorlogo img {
+  width: 45%;
+  height: auto;
+}
+
+/* Lister - alle */
+li {
+  font-family: "Ancizar Serif", serif;
+  font-weight: 300;
+  font-size: var(--font-p);
+}
+
+/* Alle links - både på lister eller f.eks. lyt til også et link*/
+a {
+  color: var(--color-purple);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--color-hover);
+}
+
+/* Knapper - der er kun koncertprogram*/
+button {
+  color: var(--color-background);
+  background-color: var(--color-purple);
+  padding: 12px 36px;
+  border-radius: 30px;
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: var(--color-hover);
+  color: var(--color-background);
+}
+
+/* Tidslinje*/
+.tidslinje {
+  display: flex;
+  justify-content: center;
+  border: solid 3px var(--color-purple);
+  border-radius: 10px;
+  padding: 0;
+  gap: 0;
+}
+.tidslinje h2 {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  padding: 15px 5px;
+  font-size: var(--font-h2);
+}
+
+.tidslinje h2:not(:last-child) {
+  border-right: 3px solid var(--color-purple);
+}
+
+.tidslinje .aktiv {
+  background-color: var(--color-purple);
+  color: var(--color-background);
+}
+
+/* CSS på hele hjemmesiden*/
+.årstal {
+  margin-top: 100px;
+}
+
+.medvirkende p {
+  margin: 1px;
+  margin-left: 15px;
+}
+
+/*Desktop version og eventuelle ændringer*/
+@media (min-width: 769px) {
+  .tidslinje {
+    display: flex;
+    gap: 0;
+    justify-content: center;
+    border: solid var(--color-purple);
+    border-radius: 10px;
+  }
+  button {
+    padding: 24px 66px;
+  }
+  /* 2026 Efterårskoncert i sct thomas kirke*/
+  .sektion1 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    margin-top: 20px;
+  }
+  .sektion1 h2 {
+    margin-top: 0;
+  }
+  #billede2 {
+    height: 350px;
+  }
+  #billede3,
+  #billede4 {
+    height: 60px;
+  }
+
+  /*75års jubilæumskoncert*/
+  #billede6 {
+    height: 60px;
+    width: 30%;
+  }
+  #video1 {
+    height: 350px;
+    width: 100%;
+  }
+
+  /*2026 John Stainers*/
+  .sektion2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  /*2026 Passionskoncer*/
+  #billede9 {
+    height: 550px;
+  }
+
+  /* 2025 fælles koncert med ålem kyrkokor*/
+  .sektion3 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    gap: 30px;
+  }
+
+  /* 2025 medvirken ved bethedas basar*/
+  .sektion4 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    gap: 30px;
+  }
+
+  /* 2025 alle helgens koncert*/
+  .sektion5 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+  }
+
+  /* 2024 medvirken i gentoftehallen */
+  #billede14 {
+    height: 500px;
+  }
+
+  /* 2023 julekoncert i korsvejens kirke */
+  .sektion6 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+  }
+
+  /* 2023 koncert i kalundborg kirke */
+  .sektion7 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+  }
+  #billede18 {
+    height: 400px;
+  }
+
+  /* 2023 Flytning til hospitalskirken */
+  .sektion8 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+  }
+
+  /* 2022 koncertrejse til bornholm */
+  .sektion9 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 70px;
+  }
+  .sektion9tekst {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .sektion9 > div:first-child {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .sektion9 > div:last-child {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* 2022 koncert i skovlunde kirke */
+  #sidsteknap {
+    margin-bottom: 150px;
+  }
+}
