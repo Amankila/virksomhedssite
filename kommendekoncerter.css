@@ -202,19 +202,16 @@ date {
   margin-bottom: 60px;
 }
 
-.info-container {
+.concert-container {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
+  grid-template-columns: 1fr;
+  gap: 40px;
 }
 
 .concerts h3 {
   color: #575090;
   font-size: 30px;
-  font-weight: bold;
-  text-decoration: underline;
-  text-underline-offset: 5px;
-  text-decoration-thickness: 1px;
+  font-weight: normal;
 }
 
 .info p {
